@@ -122,7 +122,7 @@ ui <- page_fluid(
                    font_scale = 0.9,
                    primary = 'black'), #'#C04657'
   
-  # startup_overlay_div(5000,7000),
+  startup_overlay_div(5000,7000),
   div(id = 'main-content', #class = "visually-hidden",
       slide_panel_ui('id'),
       #style = "opacity:0;",
